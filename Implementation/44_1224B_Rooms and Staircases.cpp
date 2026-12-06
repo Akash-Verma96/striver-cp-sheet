@@ -1,3 +1,10 @@
+/*
+ * Problem:       1224B Rooms and Staircases
+ * Platform:      Codeforces
+ * Solved By:     Akash Verma
+ * Date:          24 November 2026
+ */
+
 #include<bits/stdc++.h>
 
 using namespace std;
