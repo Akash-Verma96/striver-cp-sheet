@@ -141,8 +141,8 @@ The official syllabus contains the complete problem titles and their original pl
 
 | Done | SR. No. | Problem | Unique Code | Level | Revision | Notes |
 |:---:|:---:|:---|:---:|:---:|:---:|:---|
-| ☐ | 051 | Ichihime and Triangle | `1337A` | — | ☐ | — |
-| ☐ | 052 | LCM Problem | `1389A` | — | ☐ | — |
+| ☑ | 051 | Ichihime and Triangle | `1337A` | E | ☐ | — |
+| ☑ | 052 | LCM Problem | `1389A` | E | ☐ | — |
 | ☐ | 053 | Mahmoud and Ehab and the even-odd game | `959A` | — | ☐ | — |
 | ☐ | 054 | Array with Odd Sum | `1296A` | — | ☐ | — |
 | ☐ | 055 | Floor Number | `1426A` | — | ☐ | — |
