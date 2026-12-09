@@ -143,8 +143,8 @@ The official syllabus contains the complete problem titles and their original pl
 |:---:|:---:|:---|:---:|:---:|:---:|:---|
 | ☑ | 051 | Ichihime and Triangle | `1337A` | E | ☐ | — |
 | ☑ | 052 | LCM Problem | `1389A` | E | ☐ | — |
-| ☐ | 053 | Mahmoud and Ehab and the even-odd game | `959A` | — | ☐ | — |
-| ☐ | 054 | Array with Odd Sum | `1296A` | — | ☐ | — |
+| ☑ | 053 | Mahmoud and Ehab and the even-odd game | `959A` | E | ☐ | — |
+| ☑ | 054 | Array with Odd Sum | `1296A` | E | ☐ | — |
 | ☐ | 055 | Floor Number | `1426A` | — | ☐ | — |
 | ☐ | 056 | Three Pairwise Maximums | `1385A` | — | ☐ | — |
 | ☐ | 057 | Park Lighting | `1358A` | — | ☐ | — |
